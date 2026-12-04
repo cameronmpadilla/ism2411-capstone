@@ -8,7 +8,8 @@ Business Questions:
   2. Which industries make the bank money, and which lose it?
   3. Do riskier borrowers pay enough extra interest to cover the losses?
 
-AI Disclosure: [What, if anything, you used AI for]
+AI Disclosure: In this project, I used AI to understand error messages that showed up when I typed in the code incorrectly. I then took the information provided by the AI to correct my code so that the error message went away.
+
 """
 from turtle import color
 
